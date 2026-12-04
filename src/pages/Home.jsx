@@ -25,7 +25,6 @@ function HeroBoard() {
 }
 
 const VALUE_ICONS = {
-  bitcoin: <div className="value-icon value-icon-btc">₿</div>,
   animalRights: (
     <div className="value-icon">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><ellipse cx="12" cy="16.5" rx="5" ry="4" /><circle cx="5" cy="9" r="2" /><circle cx="10" cy="5" r="2" /><circle cx="15" cy="5" r="2" /><circle cx="19" cy="9" r="2" /></svg>
@@ -59,15 +58,6 @@ const PROJECTS = [
     tags: ['JavaScript', 'AI'],
     links: [{ href: 'https://github.com/yordank/AI-Assistant', label: 'projects.viewOnGithub' }],
   },
-  {
-    key: 'btcNotar',
-    name: 'BTCNotar',
-    tags: ['Node.js', 'Bitcoin', 'Open source', 'MIT'],
-    links: [
-      { href: 'https://github.com/yordank/BTCNotar', label: 'projects.viewOnGithub' },
-      { href: 'https://www.npmjs.com/package/btcnotar', text: 'npm' },
-    ],
-  },
 ];
 
 export default function Home() {
@@ -97,14 +87,6 @@ export default function Home() {
 
       <section id="about" className="about container">
         <SectionHead>{t('about.heading')}</SectionHead>
-        <figure className="about-photo">
-          <div className="about-photo-grid">
-            <img src="assets/jordan-einstein.jpg" alt="Jordan sitting on a bench next to a bronze statue of Albert Einstein" loading="lazy" width="720" height="960" className="photo-einstein" />
-            <img src="assets/jordan-chess.jpg" alt="Jordan sitting behind a wooden chess set" loading="lazy" width="640" height="640" />
-            <img src="assets/jordan-bitcoin-botev.jpg" alt="Jordan holding a Bitcoin flag next to the Botev Plovdiv mascot outside the stadium" loading="lazy" width="800" height="1267" className="photo-botev" />
-          </div>
-          <figcaption>{t('about.photoCaption')}</figcaption>
-        </figure>
         <div className="about-grid">
           <p className="about-text">{t('about.text')}</p>
           <ul className="about-facts">

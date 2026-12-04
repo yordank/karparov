@@ -41,12 +41,12 @@ railway.json             — настройки за Railway
 ## Нова статия в блога
 
 1. Създай файл `posts/<slug>.md` с текста на статията в Markdown.
-   `<slug>` е кратко име с латиница и тирета, например `bitcoin-halving`.
+   `<slug>` е кратко име с латиница и тирета, например `marathon-training`.
 2. Добави запис най-отгоре в `posts/posts.json`:
 
 ```json
 {
-  "slug": "bitcoin-halving",
+  "slug": "marathon-training",
   "date": "2026-11-10",
   "title": { "bg": "Заглавие на български", "en": "Title in English" },
   "summary": { "bg": "Едно изречение за статията.", "en": "One sentence about the post." },

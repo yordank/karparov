@@ -1,6 +1,6 @@
 /* =========================================================
    Jordan Karparov — site styles
-   Palette: cool paper + ink, Bitcoin orange as the one accent.
+   Palette: cool paper + ink, warm orange as the one accent.
    Type: Unbounded (display) + Manrope (text) — both cover
    Latin, Bulgarian, Russian and Ukrainian Cyrillic.
    ========================================================= */
@@ -345,18 +345,6 @@ section { padding-block: 88px; }
 }
 
 /* ---------- About ---------- */
-.about-photo { margin: 0 0 44px; }
-.about-photo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.about-photo img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border-radius: var(--r-lg);
-}
-.about-photo .photo-einstein { object-position: center 70%; }
-.about-photo .photo-botev { object-position: center 72%; }
-.about-photo figcaption { margin-top: 12px; font-size: 0.88rem; color: var(--text-muted); }
 
 .about-grid {
   display: grid;
@@ -386,7 +374,7 @@ section { padding-block: 88px; }
 .about-facts span a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Values ---------- */
-.values-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .value-card {
   padding: 26px 24px;
   background: var(--surface);
@@ -407,7 +395,6 @@ section { padding-block: 88px; }
   font-size: 1.2rem;
 }
 .value-icon svg { width: 22px; height: 22px; }
-.value-icon-btc { background: var(--accent); color: var(--on-accent); }
 .value-card h3 { font-size: 1.05rem; margin-bottom: 8px; }
 .value-card p { color: var(--text-muted); font-size: 0.93rem; }
 
@@ -423,7 +410,7 @@ section { padding-block: 88px; }
 .skill-card p { color: var(--text-muted); font-size: 0.93rem; }
 
 /* ---------- Projects ---------- */
-.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 .project-card {
   display: flex;
   flex-direction: column;
@@ -603,7 +590,6 @@ a.project-link[target="_blank"]::after {
   .hero { grid-template-columns: 1fr; gap: 48px; padding-block: 56px 72px; }
   .hero-board { max-width: 320px; justify-self: start; }
   .about-grid { grid-template-columns: 1fr; }
-  .values-grid { grid-template-columns: repeat(2, 1fr); }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .skill-card:nth-child(3) { padding-left: 0; border-left: 0; }
   .skill-card:nth-child(n + 3) { margin-top: 8px; }
@@ -639,10 +625,7 @@ a.project-link[target="_blank"]::after {
   .nav-links { left: 0; right: 0; }
   section { padding-block: 64px; }
   .hero-board { max-width: 240px; }
-  .about-photo-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
-  .about-photo .photo-botev { grid-column: 1 / -1; aspect-ratio: 1; }
-  .about-photo img { border-radius: var(--r-md); }
-  .values-grid { grid-template-columns: 1fr; }
+        .values-grid { grid-template-columns: 1fr; }
   .skills-grid { grid-template-columns: 1fr; }
   .skill-card, .skill-card + .skill-card { padding: 16px 0; border-left: 0; margin-top: 0; }
   .skill-card + .skill-card { border-top: 1px solid var(--border); }
